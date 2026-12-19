@@ -1,0 +1,37 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#fffaf5;color:#222}
+nav{background:#111;color:white;padding:16px 25px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.logo{font-size:25px;font-weight:bold}
+.logo span{color:#ff7a00}
+nav button{background:#ff7a00;color:white;border:none;padding:10px 16px;border-radius:6px;font-weight:bold;cursor:pointer}
+
+.hero{padding:60px 25px;text-align:center;background:#fff3e6}
+.hero h1{font-size:42px}
+.hero h1 span{color:#ff7a00}
+.hero p{color:#555;margin:12px 0 20px;font-size:17px}
+.hero button{background:#111;color:white;border:none;padding:13px 24px;border-radius:8px;cursor:pointer;font-weight:bold}
+
+/* STATISTICS */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;padding:30px 25px}
+.stat{background:white;padding:28px 15px;text-align:center;border-radius:14px;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.stat h2{font-size:36px;color:#ff7a00}
+.stat p{color:#666;margin-top:6px;font-weight:bold}
+.icon{font-size:32px}
+
+.section{padding:20px 25px 35px}
+.section h2{text-align:center;font-size:30px;margin-bottom:8px}
+.section .sub{text-align:center;color:#666;margin-bottom:22px}
+.search-wrap{display:flex;justify-content:center;margin:0 auto 18px}
+#foodSearch{width:min(100%,520px);padding:12px 15px;border:1px solid #ddd;border-radius:8px;font-size:16px;outline:none}
+#foodSearch:focus{border-color:#ff7a00;box-shadow:0 0 0 3px rgba(255,122,0,.12)}
+.no-results{text-align:center;color:#666;padding:30px 0;grid-column:1/-1}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.08);padding-bottom:16px}
+.card img{width:100%;height:190px;object-fit:cover}
+.card h3,.card p{padding:5px 15px}
+.category{color:#ff7a00;font-size:13px;font-weight:bold}
+.price{font-size:19px;font-weight:bold}
+.card button{margin:10px 15px 0;width:calc(100% - 30px);background:#ff7a00;color:white;border:none;padding:11px;border-radius:6px;cursor:pointer;font-weight:bold}
+#msg{color:green;font-weight:bold;text-align:center;margin-bottom:15px}
+footer{background:#111;color:white;text-align:center;padding:25px}

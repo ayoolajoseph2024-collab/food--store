@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TasteHub Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Taste<span>Hub</span></div>
+  <button id="orderBtn">🛒 Order (<span id="cartCount">0</span>)</button>
+</nav>
+
+<div class="hero">
+  <h1>Delicious Food, <span>Made Fresh</span> Daily</h1>
+  <p>Jollof rice, grilled chicken, burgers, pizza and more, delivered hot to your door in Lagos.</p>
+  <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">View Menu</button>
+</div>
+<div class="stats">
+  <div class="stat"><div class="icon">🏆</div><h2><span class="count" data-target="15">0</span>+</h2><p>Years Experience</p></div>
+  <div class="stat"><div class="icon">🍽️</div><h2><span class="count" data-target="120">0</span>+</h2><p>Dishes on Menu</p></div>
+  <div class="stat"><div class="icon">😊</div><h2><span class="count" data-target="50000">0</span>+</h2><p>Happy Customers</p></div>
+  <div class="stat"><div class="icon">👨‍🍳</div><h2><span class="count" data-target="25">0</span></h2><p>Expert Chefs</p></div>
+  <div class="stat"><div class="icon">⭐</div><h2>4.9</h2><p>Average Rating</p></div>
+  <div class="stat"><div class="icon">🚀</div><h2><span class="count" data-target="30">0</span> min</h2><p>Fast Delivery</p></div>
+</div>
+
+<div class="section" id="menu">
+  <h2>Our Popular Menu</h2>
+  <p class="sub">Fresh, tasty and affordable</p>
+  <div class="search-wrap">
+    <input type="search" id="foodSearch" placeholder="Search for any food..." aria-label="Search for food">
+  </div>
+  <p id="msg"></p>
+  <div class="menu" id="menuList"></div>
+</div>
+
+<footer>
+  <b>TasteHub Restaurant</b><br>
+  Lagos, Nigeria | Open Mon - Sun, 8am - 10pm
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
